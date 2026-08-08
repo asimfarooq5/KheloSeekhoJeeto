@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'router/app_router.dart';
+import 'shell/app_shell.dart';
 import 'theme/app_theme.dart';
 
 class App extends StatelessWidget {
@@ -14,6 +15,7 @@ class App extends StatelessWidget {
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
       routerConfig: AppRouter.router,
+      builder: (BuildContext context, Widget? child) => AppShell(child: child ?? const SizedBox.shrink()),
     );
   }
 }
